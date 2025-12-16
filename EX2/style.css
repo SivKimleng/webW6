@@ -1,0 +1,34 @@
+.navbar{
+    background: rgb(49, 48, 48);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    align-items: center;
+}
+.logo{
+    font-weight: bold;
+    font-size: larger;
+}
+.navlink{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.navlink a{
+    color: white;
+    text-decoration: none;
+}
+.menubtn{
+    display: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px ){
+    .menubtn{
+        display: flex;
+    }
+    .navlink{
+        display: none;
+    }
+}
